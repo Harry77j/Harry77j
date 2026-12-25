@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/banner.jpg" alt="Kyeong Beom (Harry) Jo — Functional Genomics & Virtual Cell Research" width="680" />
+  <img src="./profile/banner.jpg" alt="Kyeong Beom (Harry) Jo — Functional Genomics & Virtual Cell Research" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Kyeong Beom (Harry) Jo</h1>
