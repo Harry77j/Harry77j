@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/avatar.jpg" alt="Kyeong Beom (Harry) Jo" width="120" style="border-radius: 50%;" />
+  <img src="./profile/banner.jpg" alt="Kyeong Beom (Harry) Jo — Functional Genomics & Virtual Cell Research" width="680" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Kyeong Beom (Harry) Jo</h1>
@@ -50,9 +50,3 @@
 ## 🛠️ Methods & Stack
 - **Computational:** Python, R, Linux/Shell, Single-Cell RNA-seq / Perturb-seq, Foundation Model Benchmarking, Cytoscape
 - **Experimental:** High-throughput ORFeome Perturbation Screening, Mammalian Cell Culture & Drug Screening, Site-Directed Mutagenesis & Cloning
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" height="165" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" height="165" />
-</p>
