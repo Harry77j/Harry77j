@@ -6,6 +6,8 @@
 
 <p align="center">
   Ph.D. Student in Surgical and Interventional Sciences at <b>McGill University &amp; RI-MUHC</b> (<a href="https://kimlab.us/">Dae-Kyum Kim Lab</a>)<br>
+  <a href="https://harry77j.github.io/">Website</a> ·
+  <a href="https://harry77j.github.io/publications/bogo/">BOGO Atlas</a> ·
   <a href="https://scholar.google.com/citations?user=fiWHs_IAAAAJ&hl=en">Google Scholar</a> ·
   <a href="https://orcid.org/0000-0001-6254-2030">ORCID</a> ·
   <a href="https://www.linkedin.com/in/kbjo/">LinkedIn</a> ·
