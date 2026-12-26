@@ -26,7 +26,7 @@
 
 ## 🔬 Featured Repositories
 - **[GOF_embedding](https://github.com/Harry77j/GOF_embedding)** — Standardized `BOGO-Std-v1` corpus, categorized 9-backbone embeddings, and strict outer-fold benchmark pipeline for evaluating virtual cell models on single-copy human ORFeome GOF perturbations. [[Zenodo](https://doi.org/10.5281/zenodo.25390257)]
-- **[BOGO_analysis](https://github.com/Harry77j/BOGO_analysis)** — Analysis pipeline and ORFeome reference resources for the BOGO platform used to discover rational cancer combination therapies.
+- **[BOGO_analysis](https://github.com/Harry77j/BOGO_analysis)** — Analysis pipeline and ORFeome reference resources for the BOGO platform used to discover rational cancer combination therapies. [[Zenodo](https://doi.org/10.5281/zenodo.23964204)]
 
 ## 🔭 Experience & Education
 - **Ph.D. Student**, Surgical and Interventional Sciences, **McGill University & RI-MUHC** — [Dae-Kyum Kim Lab](https://kimlab.us/) (2025 – Present)
