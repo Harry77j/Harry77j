@@ -28,6 +28,10 @@
 - **[GOF_embedding](https://github.com/Harry77j/GOF_embedding)** — Standardized `BOGO-Std-v1` corpus, categorized 9-backbone embeddings, and strict outer-fold benchmark pipeline for evaluating virtual cell models on single-copy human ORFeome GOF perturbations. [[Zenodo](https://doi.org/10.5281/zenodo.25390257)]
 - **[BOGO_analysis](https://github.com/Harry77j/BOGO_analysis)** — Analysis pipeline and ORFeome reference resources for the BOGO platform used to discover rational cancer combination therapies. [[GOF Atlas](https://harry77j.github.io/publications/bogo/)] [[Zenodo](https://doi.org/10.5281/zenodo.23964204)]
 
+## 🛠️ Open-Source Tools
+- **TwoMinLeft** *(Coming soon)* — *"No speech shall run past breaks."* Free offline conference timer with stage display, speaker queue & logs, and live link sharing. *(Python · MIT · v0.1)*
+- **TuckIt** *(Coming soon)* — *"Drop messy folders in—100% local AI organizer."* Smart sorting, BLAKE3 deduplication, and EN/KO/FR search. *(PySide6 · Ollama · MIT · v0.1)*
+
 ## 🔭 Experience & Education
 - **Ph.D. Student**, Surgical and Interventional Sciences, **McGill University & RI-MUHC** — [Dae-Kyum Kim Lab](https://kimlab.us/) (2025 – Present)
   - *FRQS Doctoral Training Scholar (2026–2030) · Mogam Study Abroad Scholar (2026) · VP Academic, CRP Student Council*
